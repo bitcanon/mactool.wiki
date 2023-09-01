@@ -1,1 +1,1 @@
-Detailed information about the lookup command.
+Detailed information about the `lookup command`.
