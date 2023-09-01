@@ -1,0 +1,1 @@
+Detailed information about the lookup command.
